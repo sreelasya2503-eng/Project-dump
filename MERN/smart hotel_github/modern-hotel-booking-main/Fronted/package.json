@@ -1,0 +1,19 @@
+{
+  "name": "fronted",
+  "version": "1.0.0",
+  "description": "This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@angular/cli": "^19.2.27",
+    "@angular/core": "^19.2.25"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^19.2.27"
+  }
+}

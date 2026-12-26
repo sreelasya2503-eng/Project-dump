@@ -1,0 +1,14 @@
+1) ../assets/images represents the 2nd folder with assets name next path in src folder
+2) no need to use "" in image, while you pass an image as an synamic input or props
+3) in NULL, all the letters should be smaller
+while you pass as an input to a hook 
+4) all the const , let etc are create above the return statement inside a function
+5)  !=   not equal to
+    == two values are equal or not
+    === two values are equal or not including its data type 
+    ex: a=3
+        b="3"
+
+        a!=b   true 
+        a==b   true
+        a===b  false

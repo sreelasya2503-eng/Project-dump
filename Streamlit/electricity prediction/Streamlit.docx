@@ -1,0 +1,5 @@
+1) give your ipynb file to chat gpt and generate py file
+2)now give your py file to chat gpt and ask to deploy the code into streamlit
+3) run "pip install streamlit" in terminal
+4) to run the code "streamlit run app.py"
+
